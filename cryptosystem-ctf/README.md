@@ -1,8 +1,7 @@
 # Cryptosystem — Crypto Challenge Writeup
 
 **Author:** [Daffalbar](https://github.com/Daffalbar)  
-**Category:** Cryptography  
-**Difficulty:** Easy  
+**Category:** Cryptography   
 **Flag:** `THM{Just_s0m3_small_amount_of_RSA!}`
 
 ---
